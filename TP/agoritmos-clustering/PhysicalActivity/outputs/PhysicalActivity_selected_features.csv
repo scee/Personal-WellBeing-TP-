@@ -1,0 +1,15 @@
+feature
+heart_rate
+steps
+distance
+calories
+body_temp
+estimated_oxygen_variation
+sleep_score_overall_score
+sleep_score_deep_sleep_minutes
+sleep_score_sleep_time_minutes
+sleep_score_rem_sleep_percent
+sleep_score_resting_heart_rate
+daily_hrv_rmssd
+daily_hrv_nremhr
+daily_hrv_entropy

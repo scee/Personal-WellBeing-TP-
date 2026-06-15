@@ -1,0 +1,2 @@
+algorithm,feature_group,best_k,best_silhouette,best_inertia,n_features,n_samples,runtime_seconds
+KMeans,DigitalBehaviour,10,0.6771707049637611,103321.23523973455,70,14029,33.555219888687134

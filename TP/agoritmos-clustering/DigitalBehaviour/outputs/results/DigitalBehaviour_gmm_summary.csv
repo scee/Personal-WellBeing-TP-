@@ -1,0 +1,2 @@
+algorithm,feature_group,best_k,best_silhouette,best_bic,best_aic,n_features,n_samples,runtime_seconds
+GMM,DigitalBehaviour,10,0.654109435285988,-10579337.973813258,-10772279.846160375,70,14029,35.50032114982605

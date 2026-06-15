@@ -1,0 +1,5 @@
+algorithm,feature_group,main_parameter,n_clusters,silhouette,n_features,n_samples,runtime_seconds
+KMeans,Context,K=2.0,2.0,0.55145594815925,12,14029,27.186778783798218
+GMM,Context,K=10.0,10.0,0.4131931805748232,12,14029,34.53890299797058
+HDBSCAN,Context,min_cluster_size=25.0,126.0,0.9982576130598048,12,14029,30.326891899108887
+Agglomerative,Context,K=2.0,2.0,0.55145594815925,12,14029,77.54141402244568

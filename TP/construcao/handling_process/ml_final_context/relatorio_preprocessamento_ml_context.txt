@@ -1,0 +1,85 @@
+RELATÓRIO DE PRÉ-PROCESSAMENTO FINAL PARA ML COM CONTEXTO
+================================================================================
+
+Linhas iniciais: 14029
+Colunas iniciais: 262
+Missing iniciais: 141930
+
+1. Tratamento das variáveis de contexto
+Estratégia: preencher valores em falta com moda
+Colunas tratadas: 3
+- context_mood_start_day: 2735 -> 0 (moda=3.0)
+- context_stress_episode_day: 2735 -> 0 (moda=1.0)
+- context_mood_end_day: 2735 -> 0 (moda=3.0)
+
+2. Tratamento das variáveis de sessão de sono
+Estratégia: preencher valores em falta com 0
+Colunas tratadas: 0
+
+3. Tratamento das variáveis meteorológicas
+Estratégia: preencher valores em falta com mediana
+Colunas tratadas: 25
+- Humidity_00: 2735 -> 0 (mediana=95.0)
+- Humidity_01: 2735 -> 0 (mediana=96.0)
+- Humidity_02: 2735 -> 0 (mediana=98.0)
+- Humidity_03: 2735 -> 0 (mediana=98.0)
+- Humidity_04: 2735 -> 0 (mediana=98.0)
+- Humidity_05: 2735 -> 0 (mediana=99.0)
+- Humidity_06: 2735 -> 0 (mediana=98.0)
+- Humidity_07: 2735 -> 0 (mediana=93.0)
+- Humidity_08: 2735 -> 0 (mediana=87.0)
+- Humidity_09: 2735 -> 0 (mediana=80.0)
+- Humidity_10: 2735 -> 0 (mediana=71.0)
+- Humidity_11: 2735 -> 0 (mediana=69.0)
+- Humidity_12: 2735 -> 0 (mediana=56.0)
+- Humidity_13: 2735 -> 0 (mediana=58.0)
+- Humidity_14: 2735 -> 0 (mediana=57.0)
+- Humidity_15: 2735 -> 0 (mediana=52.0)
+- Humidity_16: 2735 -> 0 (mediana=57.0)
+- Humidity_17: 2735 -> 0 (mediana=64.0)
+- Humidity_18: 2735 -> 0 (mediana=69.0)
+- Humidity_19: 2735 -> 0 (mediana=74.0)
+- Humidity_20: 2735 -> 0 (mediana=86.0)
+- Humidity_21: 2735 -> 0 (mediana=90.0)
+- Humidity_22: 2735 -> 0 (mediana=91.0)
+- Humidity_23: 2735 -> 0 (mediana=91.0)
+- weather_humidity_avg_pct: 2735 -> 0 (mediana=98.0)
+
+4. Tratamento das restantes variáveis numéricas
+Estratégia: preencher valores em falta com mediana
+Colunas tratadas: 24
+- sleep_score_sleep_time_minutes: 2445 -> 0 (mediana=363.5)
+- actiondash_screen_time_min_hour: 2735 -> 0 (mediana=1.0)
+- actiondash_screen_time_min_day: 2735 -> 0 (mediana=433.0)
+- ScreenTime_00: 2735 -> 0 (mediana=5.0)
+- ScreenTime_01: 2735 -> 0 (mediana=1.0)
+- ScreenTime_05: 2735 -> 0 (mediana=2.0)
+- ScreenTime_06: 2735 -> 0 (mediana=6.0)
+- ScreenTime_07: 2735 -> 0 (mediana=9.0)
+- ScreenTime_08: 2735 -> 0 (mediana=11.0)
+- ScreenTime_09: 2735 -> 0 (mediana=15.0)
+- ScreenTime_10: 2735 -> 0 (mediana=18.0)
+- ScreenTime_11: 2735 -> 0 (mediana=20.0)
+- ScreenTime_12: 2735 -> 0 (mediana=28.0)
+- ScreenTime_13: 2735 -> 0 (mediana=25.0)
+- ScreenTime_14: 2735 -> 0 (mediana=22.0)
+- ScreenTime_15: 2735 -> 0 (mediana=24.0)
+- ScreenTime_16: 2735 -> 0 (mediana=21.0)
+- ScreenTime_17: 2735 -> 0 (mediana=26.0)
+- ScreenTime_18: 2735 -> 0 (mediana=37.0)
+- ScreenTime_19: 2735 -> 0 (mediana=42.0)
+- ScreenTime_20: 2735 -> 0 (mediana=38.0)
+- ScreenTime_21: 2735 -> 0 (mediana=32.0)
+- ScreenTime_22: 2735 -> 0 (mediana=29.0)
+- ScreenTime_23: 2735 -> 0 (mediana=25.0)
+
+5. Tratamento das variáveis categóricas/restantes
+Estratégia: preencher valores em falta com moda
+Colunas tratadas: 0
+
+RESUMO FINAL
+================================================================================
+Linhas finais: 14029
+Colunas finais: 262
+Missing finais: 0
+Estado: OK — dataset sem valores em falta.

@@ -1,0 +1,5 @@
+algorithm,feature_group,main_parameter,n_clusters,silhouette,n_features,n_samples,runtime_seconds
+KMeans,PhysicalActivity,K=10.0,10.0,0.3685014759703014,14,14029,35.9039101600647
+GMM,PhysicalActivity,K=2.0,2.0,0.5229496188783804,14,14029,74.68442010879517
+HDBSCAN,PhysicalActivity,min_cluster_size=50.0,106.0,0.5968095357889688,14,14029,38.34731721878052
+Agglomerative,PhysicalActivity,K=10.0,10.0,0.3574921201379844,14,14029,82.8549382686615

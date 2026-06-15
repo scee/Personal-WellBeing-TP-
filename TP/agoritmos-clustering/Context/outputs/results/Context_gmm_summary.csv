@@ -1,0 +1,2 @@
+algorithm,feature_group,best_k,best_silhouette,best_bic,best_aic,n_features,n_samples,runtime_seconds
+GMM,Context,10,0.41319318057482324,-604746.397390544,-611608.3310328433,12,14029,34.53890299797058

@@ -1,0 +1,2 @@
+algorithm,feature_group,best_k,best_silhouette,best_bic,best_aic,n_features,n_samples,runtime_seconds
+GMM,PhysicalActivity,2,0.5229496188783804,181286.75673946846,179482.57396663068,14,14029,74.68442010879517

@@ -1,0 +1,13 @@
+feature
+context_mood_start_day
+context_stress_episode_day
+context_mood_end_day
+hour
+day_of_week
+is_weekend
+weather_temperature_avg_c
+weather_humidity_avg_pct
+weather_cloudiness_avg_pct
+weather_uv_index_avg
+weather_wind_speed_avg_ms
+weather_rain_total_mm

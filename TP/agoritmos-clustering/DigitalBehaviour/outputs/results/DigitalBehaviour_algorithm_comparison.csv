@@ -1,0 +1,5 @@
+algorithm,feature_group,main_parameter,n_clusters,silhouette,n_features,n_samples,runtime_seconds
+KMeans,DigitalBehaviour,K=10.0,10.0,0.6771707049637611,70,14029,33.555219888687134
+GMM,DigitalBehaviour,K=10.0,10.0,0.654109435285988,70,14029,35.50032114982605
+HDBSCAN,DigitalBehaviour,min_cluster_size=25.0,87.0,0.9984395439081272,70,14029,57.93025612831116
+Agglomerative,DigitalBehaviour,K=10.0,10.0,0.6771707049637611,70,14029,96.93772983551024
